@@ -16,6 +16,8 @@ ZipMelt deletes the archive **while** it extracts, so you only need room for the
 |---|---|
 | 20 GB game download → 22 GB game: **needs 42 GB free** ❌ | Same download: **needs a little over 22 GB** ✅ |
 
+**Open with ZipMelt:** tap an archive in any file manager and pick ZipMelt. It extracts next to the archive by default.
+
 Made for PC-games-on-Android players (Winlator, GameHub and similar), where games come as big ZIP, 7z or RAR downloads.
 
 ## See it in the app
