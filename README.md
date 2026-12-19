@@ -8,7 +8,7 @@ ZipMelt deletes the archive **while** it extracts, so you only need room for the
 
 **[⬇ Download ZipMelt.apk](https://github.com/ISAAC16203/zipmelt/releases/latest/download/ZipMelt.apk)** · Android 7.0+ · free
 
-[![Support ZipMelt on Ko-fi](https://img.shields.io/badge/Ko--fi-Support%20ZipMelt-FF5E5B?logo=ko-fi&logoColor=white)](https://ko-fi.com/isaac5353)
+[![ZipMelt website](https://img.shields.io/badge/Website-isaac16203.github.io%2Fzipmelt-F0997B?logo=googlechrome&logoColor=white)](https://isaac16203.github.io/zipmelt/) [![Support ZipMelt on Ko-fi](https://img.shields.io/badge/Ko--fi-Support%20ZipMelt-FF5E5B?logo=ko-fi&logoColor=white)](https://ko-fi.com/isaac5353)
 
 <img src="docs/promo.gif" alt="ZipMelt in 20 seconds: a normal unzip needs room for both, ZipMelt shrinks the archive as files come out" width="720">
 
