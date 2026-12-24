@@ -7,7 +7,7 @@
 <meta name="description" content="Free app for Android and Windows that deletes the archive while it extracts, so a big ZIP, RAR or 7z only needs room for the files. No account, no ads.">
 <link rel="canonical" href="https://isaac16203.github.io/zipmelt/">
 <meta name="robots" content="index, follow">
-<meta name="theme-color" content="#dbe8f7">
+<meta name="theme-color" content="#243a8f">
 <meta property="og:type" content="website">
 <meta property="og:site_name" content="ZipMelt">
 <meta property="og:url" content="https://isaac16203.github.io/zipmelt/">
@@ -26,7 +26,7 @@
 <script type="application/ld+json">{"@context": "https://schema.org", "@type": "SoftwareApplication", "name": "ZipMelt", "url": "https://isaac16203.github.io/zipmelt/", "description": "Free app for Android and Windows that deletes the archive while it extracts, so a big ZIP, RAR or 7z only needs room for the files. No account, no ads.", "applicationCategory": "UtilitiesApplication", "operatingSystem": "Android 7.0 or newer, Windows 10, Windows 11", "offers": {"@type": "Offer", "price": "0", "priceCurrency": "USD"}, "downloadUrl": ["https://github.com/ISAAC16203/zipmelt/releases/latest", "https://github.com/ISAAC16203/zipmelt-windows/releases/latest"], "screenshot": "https://isaac16203.github.io/zipmelt/assets/window.png", "image": "https://isaac16203.github.io/zipmelt/assets/icon_512.png", "featureList": ["Deletes the archive while extracting (Melt / Save space)", "Checks free space before starting", "Stop any time and continue later", "ZIP, RAR, 7z, TAR, split archives, ISO and CAB", "Password-protected archives", "Create ZIP and 7z archives"]}</script>
 <script type="application/ld+json">{"@context": "https://schema.org", "@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "Is ZipMelt free?", "acceptedAnswer": {"@type": "Answer", "text": "Yes, on Android and Windows. No account and no ads. If it helps you, you can support it on Ko-fi."}}, {"@type": "Question", "name": "What if it stops halfway, or my device restarts?", "acceptedAnswer": {"@type": "Answer", "text": "The files already extracted are kept, and ZipMelt remembers where it stopped. Open the archive again and continue where it left off. Still, don't melt the only copy of something you can't download again."}}, {"@type": "Question", "name": "Why does it say \"Doesn't fit\" even with Save space?", "acceptedAnswer": {"@type": "Answer", "text": "Melt still needs room for the largest single file inside the archive, because each file is written in full before the archive can shrink by that much. Some games keep most of their data in one huge file. In that case, extract on a computer with more space and copy the result over."}}, {"@type": "Question", "name": "Does it work on FitGirl or DODI repacks?", "acceptedAnswer": {"@type": "Answer", "text": "No. Repacks are installers with their own compression, not ZIP, RAR or 7z archives, so only their own setup can unpack them. ZipMelt helps with games and mods that come as ZIP, RAR, 7z or split archives."}}, {"@type": "Question", "name": "Can the Windows app open my phone when it's plugged in?", "acceptedAnswer": {"@type": "Answer", "text": "No. Windows connects a phone as a media device, not as a drive, so apps like ZipMelt, 7-Zip and WinRAR can't open it like a drive. Use ZipMelt for Android on the phone itself. USB sticks and memory cards do show up."}}, {"@type": "Question", "name": "Is it open source?", "acceptedAnswer": {"@type": "Answer", "text": "The extraction engine, HatchZip, is open source (MIT or Apache-2.0). The ZipMelt apps are free, but their code isn't public at the moment."}}]}</script>
 <style>
-:root { --bg:#dbe8f7; --bg2:#c9dbf0; --card:#ffffff; --line:#b3c8e0; --line2:#7f99b8; --text:#12233d; --muted:#40546f; --hot:#a93c14; --goodT:#0a6b4c; --badT:#b3261e; --track:#bcd0e6; --btn:rgba(255,255,255,.55); --btnH:rgba(255,255,255,.95); --nav:rgba(219,232,247,.92); --glowA:rgba(255,255,255,.75); --glowB:rgba(255,255,255,.75); --coral:#F0997B; --coral2:#f4ad94; --good:#4fc39c; --bad:#ee6056;
+:root { --bg:#243a8f; --bg2:#1c2f79; --card:#2f47a6; --line:#4259b4; --line2:#7f93dc; --text:#f5f7ff; --muted:#c6d0f5; --hot:#ffb79e; --goodT:#7df0c8; --badT:#ffaca4; --track:#1a2b70; --btn:rgba(255,255,255,.08); --btnH:rgba(255,255,255,.18); --nav:rgba(36,58,143,.92); --glowA:rgba(130,160,255,.30); --glowB:rgba(93,202,165,.28); --coral:#F0997B; --coral2:#f4ad94; --good:#4fc39c; --bad:#ee6056;
   --sans:"Segoe UI Variable Text","Segoe UI",system-ui,-apple-system,Roboto,"Helvetica Neue",Arial,sans-serif; --disp:"Segoe UI Variable Display","Segoe UI",system-ui,-apple-system,Roboto,sans-serif; --mono:"Cascadia Code",Consolas,ui-monospace,monospace; --pad:clamp(20px,4.4vw,72px); --edge:max(var(--pad),calc((100vw - 1560px)/2 + var(--pad))); }
 * { box-sizing:border-box; }
 html { scroll-behavior:smooth; scroll-padding-top:76px; }
@@ -171,7 +171,7 @@ if (mine) { document.querySelectorAll('.cta').forEach(c => { const m = c.querySe
 
 /* the scroll story: one number from 0 to 1 drives everything */
 const story = $('top'), stage = $('stage'), says = [...$('say').children]; let scene = null, cells = null;
-try { scene = Melt3D($('scene'), { still: calm, drive: {"base":[0.33,0.43,0.58],"rail":[0.2,0.31,0.47],"full":[0.8,0.17,0.14],"glass":0.13} }); } catch (e) { console.warn('3D scene unavailable:', e.message); }
+try { scene = Melt3D($('scene'), { still: calm, drive: {"base":[0.13,0.2,0.48],"rail":[0.78,0.85,1],"full":[1,0.45,0.4],"glass":0.12} }); } catch (e) { console.warn('3D scene unavailable:', e.message); }
 // no 3D here, or too slow for it: the same story with flat squares
 function flat() { scene = null; $('scene').remove(); const g = document.createElement('div'); g.className = 'flat'; cells = Array.from({ length: 104 }, () => g.appendChild(document.createElement('i'))); stage.prepend(g); }
 if (!scene) flat();
@@ -187,11 +187,11 @@ function state(p) {
   $('ba').style.width = a / .26 + '%'; $('bf').style.width = f / .26 + '%'; $('na').textContent = gb(a); $('nf').textContent = gb(f); $('nr').textContent = gb(Math.max(0, 26 - a - f));
   if (cells) { const ca = Math.round(a * 4), cf = Math.round(f * 4); cells.forEach((c, i) => { c.className = i < ca ? 'a' : i >= 104 - cf ? 'f' : ''; }); }
 }
-let t0 = 0, n = 0, sum = 0, level = 0, run = 0;
+let t0 = 0, times = [], sum = 0, level = 0, run = 0;
 function frame(t) {
-  run = 0; if (!seen || document.hidden) return; const dt = Math.min(.05, (t - t0) / 1000 || .016); if (t0 && t - t0 < 600) { n++; sum += t - t0; } t0 = t;
-  // average frame time over about half a second or 30 frames: first draw smaller, then give up on 3D
-  if (scene && (n >= 30 || (n >= 8 && sum > 700))) { const avg = sum / n; if (avg > 28 && !level) { scene.lowRes(); level = 1; } else if (avg > 55) { flat(); last = ''; } n = sum = 0; }
+  run = 0; if (!seen || document.hidden) return; const dt = Math.min(.05, (t - t0) / 1000 || .016); if (t0 && t - t0 < 600) { times.push(t - t0); sum += t - t0; } t0 = t;
+  // The middle frame time, so a short stutter doesn't count. Slow: draw smaller. Still slow twice in a row: flat squares.
+  if (scene && (times.length >= 30 || (times.length >= 8 && sum > 1100))) { const mid = times.sort((a, b) => a - b)[times.length >> 1]; if (mid > 55 && level > 1) { flat(); last = ''; } else if (mid > (level ? 55 : 28)) { if (!level) scene.lowRes(); level++; } else if (level > 1) level = 1; times = []; sum = 0; }
   const g = goal(); cur = cur < 0 || calm ? g : cur + (g - cur) * (1 - Math.exp(-dt * 9)); if (Math.abs(g - cur) < .0002) cur = g; state(cur);
   if (scene) { scene.S.intro = Math.min(9, scene.S.intro + dt * .85); scene.draw(t / 1000, dt); }
   go();
