@@ -20,6 +20,8 @@ ZipMelt deletes the archive **while** it extracts, so you only need room for the
 
 **Open with ZipMelt:** tap an archive in any file manager and pick ZipMelt. It extracts next to the archive by default.
 
+**Copy, cut and paste:** move files and folders right in ZipMelt, also to a memory card. In **Browse**, tap the three dots next to a file.
+
 Made for PC-games-on-Android players (Winlator, GameHub and similar), where games come as big ZIP, 7z or RAR downloads.
 
 ## See it in the app
